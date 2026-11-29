@@ -1,12 +1,12 @@
 {
   "schema": "lupema-daily-knowledge-v1",
-  "publishedOn": "2026-11-28",
-  "title": "Manutenção predial: entenda as atividades preventivas, rotineiras e corretivas",
-  "text": "A manutenção preventiva é programada antes do aparecimento de problemas, considerando as condições dos sistemas e as verificações periódicas. A rotineira reúne serviços recorrentes e padronizados, como a limpeza geral. A corretiva ocorre após a identificação de uma falha, para recuperar as condições de funcionamento. Esses tipos fazem parte da gestão da edificação. Um plano de manutenção organiza as atividades previstas, sua periodicidade, os responsáveis e os recursos necessários para cada sistema ou componente. Conhecer essas diferenças ajuda a classificar as demandas e a planejar o acompanhamento da manutenção.",
+  "publishedOn": "2026-11-29",
+  "title": "Estimativas de recursos: conheça três formas de construir uma referência",
+  "text": "Estimar os recursos de um projeto envolve levantar necessidades de pessoas, materiais, equipamentos e orçamento. A estimativa por analogia utiliza valores de trabalhos anteriores semelhantes como referência. A paramétrica aplica um modelo de cálculo baseado em custos individuais conhecidos. Já a estimativa de baixo para cima, também chamada bottom-up, parte dos pacotes de trabalho, nos níveis mais detalhados da estrutura do projeto. A participação da equipe e de especialistas apoia esse levantamento. Registrar a memória de cálculo permite documentar como os valores apresentados foram obtidos.",
   "sources": [
     {
-      "label": "TCE-PR — Cartilha de Obras e Serviços de Engenharia: Plano de Manutenção e Conservação de Edificações Escolares (2026), seções 3.1 e 3.2, páginas 13–14",
-      "url": "https://www.tce.pr.gov.br/data/files/72/26/FC/BB/2DA6E9102C4505E9026B6394/Cartilha%20de%20Obras%20e%20Servicos%20de%20Engenharia%20Manutencao%20de%20Escolas%201a%20edicao.pdf"
+      "label": "CGU — Metodologia de Gestão de Projetos Estratégicos (2023), seção 1.8 — Estimar Recursos",
+      "url": "https://basedeconhecimento.cgu.gov.br/server/api/core/bitstreams/1ff86710-6d5b-421e-b2ff-cd2d51827d02/content"
     }
   ]
 }
