@@ -1,12 +1,12 @@
 {
   "schema": "lupema-daily-knowledge-v1",
-  "publishedOn": "2026-11-29",
-  "title": "Estimativas de recursos: conheça três formas de construir uma referência",
-  "text": "Estimar os recursos de um projeto envolve levantar necessidades de pessoas, materiais, equipamentos e orçamento. A estimativa por analogia utiliza valores de trabalhos anteriores semelhantes como referência. A paramétrica aplica um modelo de cálculo baseado em custos individuais conhecidos. Já a estimativa de baixo para cima, também chamada bottom-up, parte dos pacotes de trabalho, nos níveis mais detalhados da estrutura do projeto. A participação da equipe e de especialistas apoia esse levantamento. Registrar a memória de cálculo permite documentar como os valores apresentados foram obtidos.",
+  "publishedOn": "2026-11-30",
+  "title": "Modulação da alvenaria: organize os componentes desde o projeto",
+  "text": "Modular a alvenaria de blocos de concreto é organizar o projeto a partir de uma unidade modular relacionada às dimensões dos componentes. A família de blocos escolhida influencia esse planejamento e a necessidade de peças complementares. A definição considera os encontros entre paredes, os vãos de portas e janelas e os espaços destinados às instalações. A compatibilização envolve tanto a planta quanto as elevações das paredes. Por isso, a modulação faz parte do desenvolvimento do projeto e depende de detalhes coordenados com o sistema construtivo.",
   "sources": [
     {
-      "label": "CGU — Metodologia de Gestão de Projetos Estratégicos (2023), seção 1.8 — Estimar Recursos",
-      "url": "https://basedeconhecimento.cgu.gov.br/server/api/core/bitstreams/1ff86710-6d5b-421e-b2ff-cd2d51827d02/content"
+      "label": "ABCP — Alvenaria: Como Projetar a Modulação, Prática Recomendada PR-2, autoria de Cláudia Prates",
+      "url": "https://abcp.org.br/wp-content/uploads/2016/01/AE_PR2_Como_projetar_modulacao.pdf"
     }
   ]
 }
