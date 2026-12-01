@@ -1,12 +1,12 @@
 {
   "schema": "lupema-daily-knowledge-v1",
-  "publishedOn": "2026-11-30",
-  "title": "Modulação da alvenaria: organize os componentes desde o projeto",
-  "text": "Modular a alvenaria de blocos de concreto é organizar o projeto a partir de uma unidade modular relacionada às dimensões dos componentes. A família de blocos escolhida influencia esse planejamento e a necessidade de peças complementares. A definição considera os encontros entre paredes, os vãos de portas e janelas e os espaços destinados às instalações. A compatibilização envolve tanto a planta quanto as elevações das paredes. Por isso, a modulação faz parte do desenvolvimento do projeto e depende de detalhes coordenados com o sistema construtivo.",
+  "publishedOn": "2026-12-01",
+  "title": "Giro e cobertura de estoque: dois indicadores para acompanhar os materiais",
+  "text": "O giro de estoque indica quantas vezes o estoque médio de um material é renovado em determinado período. Para um item, pode ser calculado dividindo o consumo do período pelo estoque médio correspondente. A cobertura expressa por quanto tempo esse estoque médio atenderia à demanda média, sem reposição. Seu cálculo relaciona o estoque médio à taxa de consumo, resultando em dias, meses ou outra unidade de tempo. Os indicadores devem ser analisados em conjunto: a redução da cobertura também exige atenção ao tempo necessário para repor os materiais.",
   "sources": [
     {
-      "label": "ABCP — Alvenaria: Como Projetar a Modulação, Prática Recomendada PR-2, autoria de Cláudia Prates",
-      "url": "https://abcp.org.br/wp-content/uploads/2016/01/AE_PR2_Como_projetar_modulacao.pdf"
+      "label": "Fenili, Renato Ribeiro — Gestão de Materiais (Enap, 2015), capítulo 3, seções 6.2 e 6.3, páginas 68–70",
+      "url": "https://repositorio.enap.gov.br/server/api/core/bitstreams/57bce870-20c5-42a6-b40e-91fc5dec0b9d/content"
     }
   ]
 }
