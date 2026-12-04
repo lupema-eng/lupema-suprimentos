@@ -1,12 +1,12 @@
 {
   "schema": "lupema-daily-knowledge-v1",
-  "publishedOn": "2026-12-03",
-  "title": "Pavimento permeável: entenda o caminho da água pelo sistema",
-  "text": "O pavimento permeável possui espaços que permitem a passagem da água pela sua estrutura. No revestimento intertravado, essa passagem pode ocorrer por juntas, aberturas específicas ou pelas próprias peças de concreto poroso. A água alcança as camadas de base e sub-base, que podem funcionar como armazenamento temporário e filtro. Conforme a solução de projeto, ela segue para o solo, para a drenagem ou para ambos. O funcionamento depende da integração entre revestimento, materiais das camadas e destino da água. Conhecer esse conjunto ajuda a compreender a função de cada componente.",
+  "publishedOn": "2026-12-04",
+  "title": "Escopo do projeto: deixe claras as entregas e os limites do trabalho",
+  "text": "O escopo descreve os produtos e serviços que o projeto deverá entregar para atender aos seus objetivos. Sua definição deve esclarecer as entregas incluídas, suas especificações, as áreas envolvidas e as etapas previstas. Também é importante registrar as exclusões, indicando os resultados e serviços que ficam fora do trabalho combinado. Esse detalhamento ajuda a manter o foco e a alinhar expectativas entre os envolvidos. Quando surgir uma solicitação fora dos limites definidos, ela poderá ser tratada como uma proposta de mudança, em vez de ser incorporada automaticamente ao projeto.",
   "sources": [
     {
-      "label": "ABCP — Pavimento Intertravado Permeável: Melhores Práticas, 2ª edição (2021), páginas 6–8, 13–14",
-      "url": "https://abcp.org.br/wp-content/uploads/2022/09/Pavimento_Intertravado_Permeavel_Melhores_Praticas.pdf"
+      "label": "CGU — Metodologia de Gestão de Projetos Estratégicos (2023), glossário e seção 1.6 — Definir escopo e não escopo",
+      "url": "https://basedeconhecimento.cgu.gov.br/server/api/core/bitstreams/1ff86710-6d5b-421e-b2ff-cd2d51827d02/content"
     }
   ]
 }
