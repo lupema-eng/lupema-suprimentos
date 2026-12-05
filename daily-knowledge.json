@@ -1,12 +1,12 @@
 {
   "schema": "lupema-daily-knowledge-v1",
-  "publishedOn": "2026-12-04",
-  "title": "Escopo do projeto: deixe claras as entregas e os limites do trabalho",
-  "text": "O escopo descreve os produtos e serviços que o projeto deverá entregar para atender aos seus objetivos. Sua definição deve esclarecer as entregas incluídas, suas especificações, as áreas envolvidas e as etapas previstas. Também é importante registrar as exclusões, indicando os resultados e serviços que ficam fora do trabalho combinado. Esse detalhamento ajuda a manter o foco e a alinhar expectativas entre os envolvidos. Quando surgir uma solicitação fora dos limites definidos, ela poderá ser tratada como uma proposta de mudança, em vez de ser incorporada automaticamente ao projeto.",
+  "publishedOn": "2026-12-05",
+  "title": "Argamassa colante: entenda os tempos de repouso, de vida e em aberto",
+  "text": "Na argamassa colante, três conceitos descrevem etapas diferentes. O tempo de repouso corresponde ao descanso depois da primeira mistura, necessário à atuação dos aditivos. O tempo de vida indica a janela de uso do material já preparado. Já o tempo em aberto se refere ao intervalo entre espalhar a argamassa na base e posicionar a placa cerâmica, preservando a adesividade. Distinguir esses conceitos evita confundir o material no recipiente com o produto já aplicado. O Caderno de Encargos da SUDECAP ressalta que resultados de laboratório para tempo em aberto não representam automaticamente as condições da obra.",
   "sources": [
     {
-      "label": "CGU — Metodologia de Gestão de Projetos Estratégicos (2023), glossário e seção 1.6 — Definir escopo e não escopo",
-      "url": "https://basedeconhecimento.cgu.gov.br/server/api/core/bitstreams/1ff86710-6d5b-421e-b2ff-cd2d51827d02/content"
+      "label": "Prefeitura de Belo Horizonte — Caderno de Encargos SUDECAP, capítulo 14: Revestimentos (atualização de 29/08/2024), páginas 14–15",
+      "url": "https://prefeitura.pbh.gov.br/sites/default/files/estrutura-de-governo/obras-e-infraestrutura/cap14-24-08-29.pdf"
     }
   ]
 }
