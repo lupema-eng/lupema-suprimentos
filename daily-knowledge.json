@@ -1,12 +1,12 @@
 {
   "schema": "lupema-daily-knowledge-v1",
-  "publishedOn": "2026-12-05",
-  "title": "Argamassa colante: entenda os tempos de repouso, de vida e em aberto",
-  "text": "Na argamassa colante, três conceitos descrevem etapas diferentes. O tempo de repouso corresponde ao descanso depois da primeira mistura, necessário à atuação dos aditivos. O tempo de vida indica a janela de uso do material já preparado. Já o tempo em aberto se refere ao intervalo entre espalhar a argamassa na base e posicionar a placa cerâmica, preservando a adesividade. Distinguir esses conceitos evita confundir o material no recipiente com o produto já aplicado. O Caderno de Encargos da SUDECAP ressalta que resultados de laboratório para tempo em aberto não representam automaticamente as condições da obra.",
+  "publishedOn": "2026-12-06",
+  "title": "Compras: considere os custos de uso, manutenção e descarte",
+  "text": "O preço de compra é apenas uma parte do custo de um produto. Ao avaliar seu ciclo de vida, também entram despesas de operação, manutenção, reposição e destinação final. O custo total da posse reúne a aquisição e os custos posteriores associados ao bem. Para comparar alternativas, identifique quais despesas variam entre elas e utilize dados verificáveis sobre o uso previsto. Por exemplo, diferenças no consumo de energia podem ser relevantes mesmo quando os preços de compra são próximos. Registrar as premissas da comparação ajuda a tornar a decisão de suprimentos mais transparente.",
   "sources": [
     {
-      "label": "Prefeitura de Belo Horizonte — Caderno de Encargos SUDECAP, capítulo 14: Revestimentos (atualização de 29/08/2024), páginas 14–15",
-      "url": "https://prefeitura.pbh.gov.br/sites/default/files/estrutura-de-governo/obras-e-infraestrutura/cap14-24-08-29.pdf"
+      "label": "Ministério da Gestão e da Inovação em Serviços Públicos — Plano Diretor de Logística Sustentável, versão 1.1 (abril de 2024), Parte IV, páginas 35–37",
+      "url": "https://www.gov.br/compras/pt-br/agente-publico/logistica-publica-sustentavel/plano-de-gestao-de-logistica-sustentavel/plano-diretor-logistica-sustentavel-ver1.pdf"
     }
   ]
 }
