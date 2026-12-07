@@ -1,12 +1,12 @@
 {
   "schema": "lupema-daily-knowledge-v1",
-  "publishedOn": "2026-12-06",
-  "title": "Compras: considere os custos de uso, manutenção e descarte",
-  "text": "O preço de compra é apenas uma parte do custo de um produto. Ao avaliar seu ciclo de vida, também entram despesas de operação, manutenção, reposição e destinação final. O custo total da posse reúne a aquisição e os custos posteriores associados ao bem. Para comparar alternativas, identifique quais despesas variam entre elas e utilize dados verificáveis sobre o uso previsto. Por exemplo, diferenças no consumo de energia podem ser relevantes mesmo quando os preços de compra são próximos. Registrar as premissas da comparação ajuda a tornar a decisão de suprimentos mais transparente.",
+  "publishedOn": "2026-12-07",
+  "title": "Caminho crítico: entenda quais atividades determinam o prazo do projeto",
+  "text": "O caminho crítico é a sequência de atividades encadeadas com maior duração acumulada no cronograma. No modelo apresentado pela Enap, essa sequência não tem folga: um atraso em suas atividades repercute na conclusão do projeto, mantidas as demais condições do planejamento. Sua identificação depende do sequenciamento das tarefas e das durações estimadas. No acompanhamento, é importante atualizar o progresso e avaliar os efeitos das mudanças no cronograma. Essa leitura ajuda a equipe a direcionar a atenção às atividades que condicionam a entrega e a comunicar os impactos de prazo aos envolvidos.",
   "sources": [
     {
-      "label": "Ministério da Gestão e da Inovação em Serviços Públicos — Plano Diretor de Logística Sustentável, versão 1.1 (abril de 2024), Parte IV, páginas 35–37",
-      "url": "https://www.gov.br/compras/pt-br/agente-publico/logistica-publica-sustentavel/plano-de-gestao-de-logistica-sustentavel/plano-diretor-logistica-sustentavel-ver1.pdf"
+      "label": "Enap — Gestão de Projetos, módulo 3: Grupos de processos de gerenciamento de projetos (2014), seções 3.2.2 e 3.4.2",
+      "url": "https://repositorio.enap.gov.br/server/api/core/bitstreams/490e502d-f00e-4d5a-b83f-0d2fdf1ea13d/content"
     }
   ]
 }
