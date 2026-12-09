@@ -1,12 +1,12 @@
 {
   "schema": "lupema-daily-knowledge-v1",
-  "publishedOn": "2026-12-08",
-  "title": "BIM: informações conectadas para melhorar a coordenação dos projetos",
-  "text": "BIM, ou Modelagem da Informação da Construção, é uma forma colaborativa de produzir, organizar e compartilhar dados de uma construção ao longo de seu ciclo de vida. Os elementos do modelo, como paredes e instalações, podem reunir geometria, especificações, custos, prazos e dados de manutenção. O trabalho integrado entre as equipes ajuda a identificar incompatibilidades e apoia o planejamento e o controle da obra. Entender quais informações estão disponíveis em cada elemento permite aproveitar o modelo como fonte de consulta para diferentes necessidades do empreendimento.",
+  "publishedOn": "2026-12-09",
+  "title": "5S: organização e padrões que se mantêm na rotina",
+  "text": "O 5S reúne cinco sensos: utilização, organização, limpeza, padronização e disciplina. A proposta é reconhecer os itens necessários ao trabalho, definir locais que facilitem sua localização, cuidar continuamente do ambiente e estabelecer rotinas comuns à equipe. A disciplina sustenta esses hábitos ao longo do tempo. Com materiais e informações organizados, a equipe pode reduzir buscas, movimentações e desperdícios. Para manter os resultados, a liderança deve participar, dar exemplo e acompanhar as práticas regularmente. A melhoria se consolida quando os padrões combinados passam a fazer parte do trabalho diário.",
   "sources": [
     {
-      "label": "FNDE — BIM: Modelagem de informação na construção, seção «O que é»",
-      "url": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/programas/par/bim-modelagem-de-informacao-na-construcao"
+      "label": "SENAI SC — Metodologia 5S na indústria: conheça os benefícios (18/06/2026)",
+      "url": "https://institutos.sc.senai.br/blog/metodologia-5s/"
     }
   ]
 }
