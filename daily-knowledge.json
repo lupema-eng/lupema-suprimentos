@@ -1,12 +1,12 @@
 {
   "schema": "lupema-daily-knowledge-v1",
-  "publishedOn": "2026-12-09",
-  "title": "5S: organização e padrões que se mantêm na rotina",
-  "text": "O 5S reúne cinco sensos: utilização, organização, limpeza, padronização e disciplina. A proposta é reconhecer os itens necessários ao trabalho, definir locais que facilitem sua localização, cuidar continuamente do ambiente e estabelecer rotinas comuns à equipe. A disciplina sustenta esses hábitos ao longo do tempo. Com materiais e informações organizados, a equipe pode reduzir buscas, movimentações e desperdícios. Para manter os resultados, a liderança deve participar, dar exemplo e acompanhar as práticas regularmente. A melhoria se consolida quando os padrões combinados passam a fazer parte do trabalho diário.",
+  "publishedOn": "2026-12-10",
+  "title": "Concreto autoadensável: entenda a importância da fluidez e da coesão",
+  "text": "O concreto autoadensável (CAA) caracteriza-se por escoar e preencher as fôrmas pela ação da gravidade, mantendo a mistura homogênea. Duas propriedades ajudam a compreender esse comportamento: a fluidez, relacionada à capacidade de escoamento, e a coesão, que mantém os componentes unidos durante esse percurso. A formulação busca equilibrar essas características para permitir o preenchimento dos espaços e o envolvimento das armaduras. A publicação técnica da ABESC também destaca que o acabamento final depende de fatores como dosagem, desmoldante, lançamento, cura e controle do processo.",
   "sources": [
     {
-      "label": "SENAI SC — Metodologia 5S na indústria: conheça os benefícios (18/06/2026)",
-      "url": "https://institutos.sc.senai.br/blog/metodologia-5s/"
+      "label": "ABESC — Concreto autoadensável: Recomendações, páginas 2–4",
+      "url": "https://abesc.org.br/wp-content/uploads/2022/10/Artigo-Abesc_concreto-autoadensavel_jun22.pdf"
     }
   ]
 }
