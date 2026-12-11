@@ -1,12 +1,12 @@
 {
   "schema": "lupema-daily-knowledge-v1",
-  "publishedOn": "2026-12-10",
-  "title": "Concreto autoadensável: entenda a importância da fluidez e da coesão",
-  "text": "O concreto autoadensável (CAA) caracteriza-se por escoar e preencher as fôrmas pela ação da gravidade, mantendo a mistura homogênea. Duas propriedades ajudam a compreender esse comportamento: a fluidez, relacionada à capacidade de escoamento, e a coesão, que mantém os componentes unidos durante esse percurso. A formulação busca equilibrar essas características para permitir o preenchimento dos espaços e o envolvimento das armaduras. A publicação técnica da ABESC também destaca que o acabamento final depende de fatores como dosagem, desmoldante, lançamento, cura e controle do processo.",
+  "publishedOn": "2026-12-11",
+  "title": "Critérios de aceitação: defina como a entrega será conferida",
+  "text": "Critérios de aceitação tornam explícitas as condições esperadas para uma entrega. A Enap recomenda defini-los de forma objetiva, para que quem fornece compreenda o resultado solicitado. O planejamento da qualidade também deve prever metas, métricas e listas de verificação para o acompanhamento. Uma aplicação prática é organizar a conferência das características previstas, dos documentos necessários e dos requisitos do escopo. O aceite das entregas relevantes deve ser formalizado pela parte responsável por sua validação. Essa organização ajuda a alinhar expectativas e a identificar divergências antes de considerar uma entrega concluída.",
   "sources": [
     {
-      "label": "ABESC — Concreto autoadensável: Recomendações, páginas 2–4",
-      "url": "https://abesc.org.br/wp-content/uploads/2022/10/Artigo-Abesc_concreto-autoadensavel_jun22.pdf"
+      "label": "Enap — Gestão de Projetos, módulo 3: Grupos de processos de gerenciamento de projetos (2014), seções 3.2.4, 3.3.6 e 3.4.1",
+      "url": "https://repositorio.enap.gov.br/server/api/core/bitstreams/490e502d-f00e-4d5a-b83f-0d2fdf1ea13d/content"
     }
   ]
 }
