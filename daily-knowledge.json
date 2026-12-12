@@ -1,12 +1,12 @@
 {
   "schema": "lupema-daily-knowledge-v1",
-  "publishedOn": "2026-12-11",
-  "title": "Critérios de aceitação: defina como a entrega será conferida",
-  "text": "Critérios de aceitação tornam explícitas as condições esperadas para uma entrega. A Enap recomenda defini-los de forma objetiva, para que quem fornece compreenda o resultado solicitado. O planejamento da qualidade também deve prever metas, métricas e listas de verificação para o acompanhamento. Uma aplicação prática é organizar a conferência das características previstas, dos documentos necessários e dos requisitos do escopo. O aceite das entregas relevantes deve ser formalizado pela parte responsável por sua validação. Essa organização ajuda a alinhar expectativas e a identificar divergências antes de considerar uma entrega concluída.",
+  "publishedOn": "2026-12-12",
+  "title": "Quantitativos: confira a unidade de medida junto com o número",
+  "text": "No Sistema Internacional de Unidades, o metro (m) expressa comprimento, o metro quadrado (m²) expressa área e o metro cúbico (m³) expressa volume. Cada unidade corresponde a uma grandeza diferente. Na conferência de quantitativos, uma aplicação prática é verificar se o número e a unidade representam o mesmo objeto de medição no levantamento e na proposta. A escrita também deve ser clara: o número vem antes da unidade, separado por um espaço, e os símbolos permanecem iguais no plural. Esses cuidados ajudam a evitar ambiguidades na comunicação das quantidades.",
   "sources": [
     {
-      "label": "Enap — Gestão de Projetos, módulo 3: Grupos de processos de gerenciamento de projetos (2014), seções 3.2.4, 3.3.6 e 3.4.1",
-      "url": "https://repositorio.enap.gov.br/server/api/core/bitstreams/490e502d-f00e-4d5a-b83f-0d2fdf1ea13d/content"
+      "label": "Inmetro/IPQ — Sistema Internacional de Unidades (SI), tradução luso-brasileira, 2ª edição (2025), seções 5.2 e 5.4.3 e Quadro Geral de Unidades de Medida",
+      "url": "https://www.gov.br/inmetro/pt-br/assuntos/metrologia-cientifica/recursos-para-a-comunidade/publicacoes/documentos-tecnicos-em-metrologia/si_versao_final.pdf/@@download/file"
     }
   ]
 }
