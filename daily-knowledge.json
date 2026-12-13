@@ -1,12 +1,12 @@
 {
   "schema": "lupema-daily-knowledge-v1",
-  "publishedOn": "2026-12-12",
-  "title": "Quantitativos: confira a unidade de medida junto com o número",
-  "text": "No Sistema Internacional de Unidades, o metro (m) expressa comprimento, o metro quadrado (m²) expressa área e o metro cúbico (m³) expressa volume. Cada unidade corresponde a uma grandeza diferente. Na conferência de quantitativos, uma aplicação prática é verificar se o número e a unidade representam o mesmo objeto de medição no levantamento e na proposta. A escrita também deve ser clara: o número vem antes da unidade, separado por um espaço, e os símbolos permanecem iguais no plural. Esses cuidados ajudam a evitar ambiguidades na comunicação das quantidades.",
+  "publishedOn": "2026-12-13",
+  "title": "Pareto: use a frequência das ocorrências para orientar melhorias",
+  "text": "O gráfico de Pareto organiza categorias de problemas em barras, da maior para a menor frequência. Uma linha mostra a participação acumulada dessas categorias no total analisado. Essa visualização ajuda a escolher onde concentrar os esforços de melhoria. Uma aplicação prática é agrupar registros por tipo de ocorrência e observar quais se repetem mais no período escolhido. Depois da análise, a equipe pode transformar as prioridades em um plano de ação com metas e responsáveis definidos. Assim, o gráfico apoia a passagem dos registros de problemas para ações organizadas de melhoria.",
   "sources": [
     {
-      "label": "Inmetro/IPQ — Sistema Internacional de Unidades (SI), tradução luso-brasileira, 2ª edição (2025), seções 5.2 e 5.4.3 e Quadro Geral de Unidades de Medida",
-      "url": "https://www.gov.br/inmetro/pt-br/assuntos/metrologia-cientifica/recursos-para-a-comunidade/publicacoes/documentos-tecnicos-em-metrologia/si_versao_final.pdf/@@download/file"
+      "label": "Anvisa — O que fazer com os resultados do gráfico de Pareto: conceitos, leitura e plano de ação",
+      "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/avaliacoes-nacionais/Graficodepareto.pdf/@@display-file/file"
     }
   ]
 }
