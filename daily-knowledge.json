@@ -1,12 +1,12 @@
 {
   "schema": "lupema-daily-knowledge-v1",
-  "publishedOn": "2026-12-14",
-  "title": "Estoque: entenda a diferença entre PEPS e PVPS",
-  "text": "PEPS e PVPS são critérios para organizar a saída de materiais do estoque. No PEPS, a prioridade é dos itens recebidos há mais tempo. No PVPS, a prioridade é dos itens cuja validade termina antes. O guia do MPRJ recomenda PVPS para materiais com prazo de validade e PEPS para aqueles sem esse prazo. Na prática, um lote recebido depois pode vencer antes de outro mais antigo. Por isso, acompanhar as entradas e conferir periodicamente as validades ajuda a definir a sequência de distribuição e a organizar o consumo.",
+  "publishedOn": "2026-12-15",
+  "title": "Planejamento em ondas sucessivas: detalhe o trabalho conforme as informações evoluem",
+  "text": "O planejamento em ondas sucessivas desenvolve o plano de forma progressiva. As tarefas de curto prazo recebem mais detalhes, enquanto o trabalho mais distante é inicialmente descrito de maneira mais geral. Conforme novas informações e estimativas ficam disponíveis, a equipe revisa e aprofunda o planejamento. O manual do INPI ressalta que esse detalhamento deve considerar a proximidade dos prazos das entregas e permitir seu acompanhamento adequado. Uma aplicação prática é programar revisões do cronograma para esclarecer tarefas, dependências e responsáveis antes que as próximas entregas se tornem urgentes.",
   "sources": [
     {
-      "label": "MPRJ — Guia prático para gestão de bens de consumo, seção 05: Orientações sobre o acondicionamento dos materiais e distribuição",
-      "url": "https://www.mprj.mp.br/documents/20184/281745/guia_pratico_para_gesto_de_bens_de_consumo.pdf"
+      "label": "INPI — Manual de Gerenciamento de Projetos, versão 2.0 (2018), seção 4.2 e seção 4.2.5",
+      "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/pr-031_2019-tornar-publica-a-versao-2-0-manual-de-gerenciamento-de-projetos.pdf/@@download/file"
     }
   ]
 }
