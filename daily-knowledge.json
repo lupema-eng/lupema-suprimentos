@@ -1,12 +1,12 @@
 {
   "schema": "lupema-daily-knowledge-v1",
-  "publishedOn": "2026-12-15",
-  "title": "Planejamento em ondas sucessivas: detalhe o trabalho conforme as informações evoluem",
-  "text": "O planejamento em ondas sucessivas desenvolve o plano de forma progressiva. As tarefas de curto prazo recebem mais detalhes, enquanto o trabalho mais distante é inicialmente descrito de maneira mais geral. Conforme novas informações e estimativas ficam disponíveis, a equipe revisa e aprofunda o planejamento. O manual do INPI ressalta que esse detalhamento deve considerar a proximidade dos prazos das entregas e permitir seu acompanhamento adequado. Uma aplicação prática é programar revisões do cronograma para esclarecer tarefas, dependências e responsáveis antes que as próximas entregas se tornem urgentes.",
+  "publishedOn": "2026-12-16",
+  "title": "Acústica: entenda isolamento e absorção sonora",
+  "text": "O isolamento acústico tem como objetivo diminuir a transmissão de energia sonora para ambientes vizinhos. A absorção sonora atua sobre a energia refletida pelas superfícies dentro do próprio ambiente. Essas definições, apresentadas pelo IPT, ajudam a esclarecer qual função se espera de uma solução acústica. Na consulta de materiais e propostas, uma aplicação prática é identificar se a necessidade envolve a passagem de som entre espaços ou as reflexões no interior de um recinto. Descrever essa finalidade com clareza ajuda a organizar a pesquisa e o diálogo com a equipe técnica.",
   "sources": [
     {
-      "label": "INPI — Manual de Gerenciamento de Projetos, versão 2.0 (2018), seção 4.2 e seção 4.2.5",
-      "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/pr-031_2019-tornar-publica-a-versao-2-0-manual-de-gerenciamento-de-projetos.pdf/@@download/file"
+      "label": "IPT — Comunicação Técnica nº 176875: Conforto acústico pós-pandemia (2020), seção «Isolação e Absorção sonora»",
+      "url": "https://escriba.ipt.br/pdf/176875.pdf"
     }
   ]
 }
