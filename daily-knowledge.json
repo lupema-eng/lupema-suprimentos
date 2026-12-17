@@ -1,12 +1,12 @@
 {
   "schema": "lupema-daily-knowledge-v1",
-  "publishedOn": "2026-12-16",
-  "title": "Acústica: entenda isolamento e absorção sonora",
-  "text": "O isolamento acústico tem como objetivo diminuir a transmissão de energia sonora para ambientes vizinhos. A absorção sonora atua sobre a energia refletida pelas superfícies dentro do próprio ambiente. Essas definições, apresentadas pelo IPT, ajudam a esclarecer qual função se espera de uma solução acústica. Na consulta de materiais e propostas, uma aplicação prática é identificar se a necessidade envolve a passagem de som entre espaços ou as reflexões no interior de um recinto. Descrever essa finalidade com clareza ajuda a organizar a pesquisa e o diálogo com a equipe técnica.",
+  "publishedOn": "2026-12-17",
+  "title": "Matriz de responsabilidades: esclareça o papel de cada área nas entregas",
+  "text": "A matriz de responsabilidades relaciona as entregas do projeto às áreas participantes e registra o papel de cada uma. No modelo apresentado pelo INPI, esses papéis incluem executor, responsável, aprovador, consultado e informado. Essa organização torna visível como cada área participa de cada resultado esperado. Uma aplicação prática é conferir, durante o planejamento, quem executará o trabalho, quem responderá pela entrega, quem a aprovará e quais áreas precisam contribuir ou receber informações. Esclarecer esses papéis com a equipe ajuda a encaminhar demandas e a coordenar as interfaces do projeto.",
   "sources": [
     {
-      "label": "IPT — Comunicação Técnica nº 176875: Conforto acústico pós-pandemia (2020), seção «Isolação e Absorção sonora»",
-      "url": "https://escriba.ipt.br/pdf/176875.pdf"
+      "label": "INPI — Manual de Gerenciamento de Projetos, versão 2.0 (2018), seção 4.2.1 e quadro 9: Matriz de responsabilidades da equipe técnica",
+      "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/pr-031_2019-tornar-publica-a-versao-2-0-manual-de-gerenciamento-de-projetos.pdf/@@download/file"
     }
   ]
 }
