@@ -1,12 +1,12 @@
 {
   "schema": "lupema-daily-knowledge-v1",
-  "publishedOn": "2026-12-17",
-  "title": "Matriz de responsabilidades: esclareça o papel de cada área nas entregas",
-  "text": "A matriz de responsabilidades relaciona as entregas do projeto às áreas participantes e registra o papel de cada uma. No modelo apresentado pelo INPI, esses papéis incluem executor, responsável, aprovador, consultado e informado. Essa organização torna visível como cada área participa de cada resultado esperado. Uma aplicação prática é conferir, durante o planejamento, quem executará o trabalho, quem responderá pela entrega, quem a aprovará e quais áreas precisam contribuir ou receber informações. Esclarecer esses papéis com a equipe ajuda a encaminhar demandas e a coordenar as interfaces do projeto.",
+  "publishedOn": "2026-12-18",
+  "title": "Produtividade: relacione as entregas aos recursos utilizados",
+  "text": "A produtividade relaciona os resultados obtidos aos recursos empregados, como tempo, materiais, equipamentos e trabalho da equipe. O SENAI Paraná destaca que melhorar esse desempenho envolve qualidade, organização dos processos e redução de desperdícios. Uma aplicação prática é acompanhar, no mesmo período, o volume entregue, os recursos consumidos e os registros de rejeição ou retrabalho. Essa leitura conjunta ajuda a reconhecer gargalos e oportunidades de melhoria. Treinamento contínuo, revisão dos processos e acompanhamento por indicadores contribuem para tornar a operação mais consistente e previsível.",
   "sources": [
     {
-      "label": "INPI — Manual de Gerenciamento de Projetos, versão 2.0 (2018), seção 4.2.1 e quadro 9: Matriz de responsabilidades da equipe técnica",
-      "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/pr-031_2019-tornar-publica-a-versao-2-0-manual-de-gerenciamento-de-projetos.pdf/@@download/file"
+      "label": "SENAI Paraná — Por que sua indústria não pode ignorar o tema produtividade? (26/12/2025), conceito e monitoramento da produtividade",
+      "url": "https://www.senaipr.org.br/tecnologiaeinovacao/blog/por-que-sua-industria-nao-pode-ignorar-o-tema-produtividade-1-36287-498566.shtml"
     }
   ]
 }
