@@ -1,12 +1,12 @@
 {
   "schema": "lupema-daily-knowledge-v1",
-  "publishedOn": "2026-12-18",
-  "title": "Produtividade: relacione as entregas aos recursos utilizados",
-  "text": "A produtividade relaciona os resultados obtidos aos recursos empregados, como tempo, materiais, equipamentos e trabalho da equipe. O SENAI Paraná destaca que melhorar esse desempenho envolve qualidade, organização dos processos e redução de desperdícios. Uma aplicação prática é acompanhar, no mesmo período, o volume entregue, os recursos consumidos e os registros de rejeição ou retrabalho. Essa leitura conjunta ajuda a reconhecer gargalos e oportunidades de melhoria. Treinamento contínuo, revisão dos processos e acompanhamento por indicadores contribuem para tornar a operação mais consistente e previsível.",
+  "publishedOn": "2026-12-19",
+  "title": "Drywall: conheça as chapas e sua participação no sistema construtivo",
+  "text": "As chapas de gesso para drywall são painéis com núcleo de gesso hidratado revestido por cartão especial. Elas participam de sistemas destinados a paredes, forros e revestimentos internos, associados a uma estrutura de suporte. Existem chapas com características diferentes conforme a finalidade prevista. Para organizar uma pesquisa de materiais, uma aplicação prática é registrar o uso pretendido e identificar os componentes descritos na documentação técnica do sistema. Esse cuidado ajuda a esclarecer o que está sendo consultado e a alinhar a descrição dos materiais com a equipe de projeto.",
   "sources": [
     {
-      "label": "SENAI Paraná — Por que sua indústria não pode ignorar o tema produtividade? (26/12/2025), conceito e monitoramento da produtividade",
-      "url": "https://www.senaipr.org.br/tecnologiaeinovacao/blog/por-que-sua-industria-nao-pode-ignorar-o-tema-produtividade-1-36287-498566.shtml"
+      "label": "Gypsum — Sistema drywall: tudo que você precisa saber (26/04/2021), composição e aplicações das chapas",
+      "url": "https://www.gypsum.com.br/pt-br/centro-de-apoio/blog/141803/tudo-sobre-sistema-drywall/"
     }
   ]
 }
