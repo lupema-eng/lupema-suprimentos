@@ -1,12 +1,12 @@
 {
   "schema": "lupema-daily-knowledge-v1",
-  "publishedOn": "2026-12-19",
-  "title": "Drywall: conheça as chapas e sua participação no sistema construtivo",
-  "text": "As chapas de gesso para drywall são painéis com núcleo de gesso hidratado revestido por cartão especial. Elas participam de sistemas destinados a paredes, forros e revestimentos internos, associados a uma estrutura de suporte. Existem chapas com características diferentes conforme a finalidade prevista. Para organizar uma pesquisa de materiais, uma aplicação prática é registrar o uso pretendido e identificar os componentes descritos na documentação técnica do sistema. Esse cuidado ajuda a esclarecer o que está sendo consultado e a alinhar a descrição dos materiais com a equipe de projeto.",
+  "publishedOn": "2026-12-20",
+  "title": "Poka-yoke: incorpore a prevenção de erros ao processo",
+  "text": "Poka-yoke reúne métodos que ajudam a evitar enganos ou a identificá-los no momento em que acontecem. O foco está no ponto do processo em que o erro pode surgir, como a escolha de um componente incorreto ou o esquecimento de uma etapa. O Lean Institute Brasil explica que o conceito também se aplica a rotinas administrativas. Um exemplo nesse contexto é um formulário que sinaliza informações obrigatórias ausentes antes de permitir o envio. Ao revisar uma rotina, vale identificar onde ocorrem falhas repetidas e quais verificações simples podem ajudar a preveni-las.",
   "sources": [
     {
-      "label": "Gypsum — Sistema drywall: tudo que você precisa saber (26/04/2021), composição e aplicações das chapas",
-      "url": "https://www.gypsum.com.br/pt-br/centro-de-apoio/blog/141803/tudo-sobre-sistema-drywall/"
+      "label": "Lean Institute Brasil — O que é Poka-Yoke: significado, prevenção de erros e aplicações",
+      "url": "https://www.lean.org.br/leanweb/leanweb/conceitos/89/poka-yoke"
     }
   ]
 }
