@@ -1,12 +1,12 @@
 {
   "schema": "lupema-daily-knowledge-v1",
-  "publishedOn": "2026-12-20",
-  "title": "Poka-yoke: incorpore a prevenção de erros ao processo",
-  "text": "Poka-yoke reúne métodos que ajudam a evitar enganos ou a identificá-los no momento em que acontecem. O foco está no ponto do processo em que o erro pode surgir, como a escolha de um componente incorreto ou o esquecimento de uma etapa. O Lean Institute Brasil explica que o conceito também se aplica a rotinas administrativas. Um exemplo nesse contexto é um formulário que sinaliza informações obrigatórias ausentes antes de permitir o envio. Ao revisar uma rotina, vale identificar onde ocorrem falhas repetidas e quais verificações simples podem ajudar a preveni-las.",
+  "publishedOn": "2026-12-21",
+  "title": "Premissas e restrições: registre as condições do planejamento",
+  "text": "Premissas são hipóteses adotadas como válidas para elaborar o planejamento, mesmo quando ainda dependem de confirmação. Restrições são limitações internas ou externas que afetam as opções do projeto, como uma data fixa para determinada entrega. A metodologia da Conab orienta identificar, documentar e validar as premissas durante o planejamento. Um exemplo de premissa é considerar que um recurso estará disponível em certo momento; sua confirmação pode influenciar a programação. Registrar essas condições ajuda a equipe a compreender em que o plano se apoia e quais limites precisam ser considerados.",
   "sources": [
     {
-      "label": "Lean Institute Brasil — O que é Poka-Yoke: significado, prevenção de erros e aplicações",
-      "url": "https://www.lean.org.br/leanweb/leanweb/conceitos/89/poka-yoke"
+      "label": "Conab — Metodologia de Gerenciamento de Projetos de Tecnologia da Informação, documento 60.114, instruções do Plano de Gerenciamento de Projetos: itens 12 e 13",
+      "url": "https://www.gov.br/conab/pt-br/acesso-a-informacao/institucional/atos-normativos/normas-da-organizacao/administracao/60-114_norma_metodologia_gerenciamento_projetos_ti.pdf"
     }
   ]
 }
