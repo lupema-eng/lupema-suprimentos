@@ -1,12 +1,12 @@
 {
   "schema": "lupema-daily-knowledge-v1",
-  "publishedOn": "2026-12-24",
-  "title": "Recebimento de materiais: confira quantidade, especificação e condição visual",
-  "text": "A conferência no recebimento reúne verificações complementares. A inspeção visual procura avarias e sinais de dano nas embalagens; a quantitativa compara o que chegou com a quantidade informada na nota fiscal; e a qualitativa verifica a correspondência do material às características contratadas. Contar volumes, por exemplo, não substitui conferir a especificação do produto. A cartilha do Governo de Minas Gerais também orienta solicitar a regularização quando a entrega apresenta divergências de documentação, quantidade ou qualidade. Essa rotina ajuda a identificar problemas antes de encaminhar os materiais ao estoque ou ao uso.",
+  "publishedOn": "2026-12-25",
+  "title": "Lições aprendidas: transforme acertos e dificuldades em conhecimento",
+  "text": "Encerrar um projeto ou uma fase também é uma oportunidade de aprender. O material de gestão de projetos do TJDFT orienta documentar os resultados e atualizar as lições aprendidas para aproveitamento em outras oportunidades. O registro deve contemplar tanto as dificuldades quanto as experiências bem-sucedidas. Reunir a equipe para refletir sobre os principais desafios ajuda a transformar a experiência em conhecimento compartilhado. Esse aprendizado pode orientar trabalhos futuros e contribuir para prevenir a repetição de erros. A documentação preserva o que foi aprendido para além das pessoas que participaram daquela entrega.",
   "sources": [
     {
-      "label": "Governo de Minas Gerais — Cartilha de Gestão de Almoxarifados, seções 3.1.3 e 3.1.4 (2017)",
-      "url": "https://www.mg.gov.br/system/files/media/planejamento/documento_detalhado/2022/gestao-de-logistica-e-patrimonio/gestao-de-suprimentos/cartilha_gestao_de_almoxarifados_-_final.pdf"
+      "label": "TJDFT — Exercitando a Gestão de Projetos, Módulo IV, seção 3: Encerramento",
+      "url": "https://wp-escola.tjdft.jus.br/projetos/pagina-inicial/modulo-iv-execucao/"
     }
   ]
 }
