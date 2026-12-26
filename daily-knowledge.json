@@ -1,12 +1,12 @@
 {
   "schema": "lupema-daily-knowledge-v1",
-  "publishedOn": "2026-12-25",
-  "title": "Lições aprendidas: transforme acertos e dificuldades em conhecimento",
-  "text": "Encerrar um projeto ou uma fase também é uma oportunidade de aprender. O material de gestão de projetos do TJDFT orienta documentar os resultados e atualizar as lições aprendidas para aproveitamento em outras oportunidades. O registro deve contemplar tanto as dificuldades quanto as experiências bem-sucedidas. Reunir a equipe para refletir sobre os principais desafios ajuda a transformar a experiência em conhecimento compartilhado. Esse aprendizado pode orientar trabalhos futuros e contribuir para prevenir a repetição de erros. A documentação preserva o que foi aprendido para além das pessoas que participaram daquela entrega.",
+  "publishedOn": "2026-12-26",
+  "title": "Cura do concreto: por que preservar a água faz diferença",
+  "text": "A cura do concreto está ligada à preservação da água necessária à hidratação do cimento. Na publicação da ABCP sobre produção de produtos de concreto, o conceito envolve cuidados para evitar que essa água se perca por evaporação. Quando a perda ocorre de forma precoce, o desenvolvimento da resistência pode ser prejudicado. Por isso, aparência seca e qualidade do concreto são aspectos diferentes: o objetivo da cura é favorecer a hidratação, e não acelerar a secagem da peça.",
   "sources": [
     {
-      "label": "TJDFT — Exercitando a Gestão de Projetos, Módulo IV, seção 3: Encerramento",
-      "url": "https://wp-escola.tjdft.jus.br/projetos/pagina-inicial/modulo-iv-execucao/"
+      "label": "ABCP — Produção: o nascimento dos produtos de concreto, fascículo 3, seção “Curar não é evaporar”",
+      "url": "https://abcp.org.br/wp-content/uploads/2016/01/mao_fasciculo_3.pdf"
     }
   ]
 }
