@@ -1,12 +1,12 @@
 {
   "schema": "lupema-daily-knowledge-v1",
-  "publishedOn": "2026-12-26",
-  "title": "Cura do concreto: por que preservar a água faz diferença",
-  "text": "A cura do concreto está ligada à preservação da água necessária à hidratação do cimento. Na publicação da ABCP sobre produção de produtos de concreto, o conceito envolve cuidados para evitar que essa água se perca por evaporação. Quando a perda ocorre de forma precoce, o desenvolvimento da resistência pode ser prejudicado. Por isso, aparência seca e qualidade do concreto são aspectos diferentes: o objetivo da cura é favorecer a hidratação, e não acelerar a secagem da peça.",
+  "publishedOn": "2026-12-27",
+  "title": "Inventário de materiais: compare a contagem física com os registros",
+  "text": "O inventário de materiais reúne a contagem física e o registro detalhado dos itens em estoque. Comparar o resultado com o saldo registrado permite identificar divergências: a quantidade encontrada pode ser maior ou menor que a indicada no controle. Código, descrição, unidade e localização ajudam a organizar essa comparação. O manual de almoxarifado do SIADES, do Espírito Santo, distingue a etapa de contagem da etapa de correção e prevê registros específicos para os ajustes. Documentar essas operações favorece a rastreabilidade e facilita a análise dos resultados do inventário.",
   "sources": [
     {
-      "label": "ABCP — Produção: o nascimento dos produtos de concreto, fascículo 3, seção “Curar não é evaporar”",
-      "url": "https://abcp.org.br/wp-content/uploads/2016/01/mao_fasciculo_3.pdf"
+      "label": "Governo do Espírito Santo — Manual SIADES, Módulo Almoxarifado: Inventário",
+      "url": "https://portalsiades.es.gov.br/Media/Siades/Aprendizado/Manuais/Almoxarifado/Manual%20Almoxarifado%20ES%20-%20Invent%C3%A1rio.pdf"
     }
   ]
 }
