@@ -1,12 +1,12 @@
 {
   "schema": "lupema-daily-knowledge-v1",
-  "publishedOn": "2026-12-27",
-  "title": "Inventário de materiais: compare a contagem física com os registros",
-  "text": "O inventário de materiais reúne a contagem física e o registro detalhado dos itens em estoque. Comparar o resultado com o saldo registrado permite identificar divergências: a quantidade encontrada pode ser maior ou menor que a indicada no controle. Código, descrição, unidade e localização ajudam a organizar essa comparação. O manual de almoxarifado do SIADES, do Espírito Santo, distingue a etapa de contagem da etapa de correção e prevê registros específicos para os ajustes. Documentar essas operações favorece a rastreabilidade e facilita a análise dos resultados do inventário.",
+  "publishedOn": "2026-12-28",
+  "title": "Cinco porquês: investigue as causas antes de definir a solução",
+  "text": "A técnica dos cinco porquês aprofunda a investigação de um problema por meio de perguntas sucessivas. A cada resposta, a equipe volta a perguntar por que aquela situação ocorreu, procurando compreender as relações entre as causas. Segundo a CGU, cinco é uma referência, não uma quantidade obrigatória de perguntas. A discussão precisa ser clara e objetiva, com participação da equipe. Há limitações: pessoas diferentes podem chegar a explicações distintas, e problemas complexos exigem outras abordagens. A ferramenta pode apoiar os primeiros passos da análise, sem substituir uma investigação mais abrangente quando necessária.",
   "sources": [
     {
-      "label": "Governo do Espírito Santo — Manual SIADES, Módulo Almoxarifado: Inventário",
-      "url": "https://portalsiades.es.gov.br/Media/Siades/Aprendizado/Manuais/Almoxarifado/Manual%20Almoxarifado%20ES%20-%20Invent%C3%A1rio.pdf"
+      "label": "CGU — Orientação Prática: Relatório de Auditoria (2019), apêndice A, Técnica dos cinco porquês",
+      "url": "https://wiki.cgu.gov.br/index.php?title=Orienta%C3%A7%C3%A3o_Pr%C3%A1tica:_Relat%C3%B3rio_de_Auditoria"
     }
   ]
 }
