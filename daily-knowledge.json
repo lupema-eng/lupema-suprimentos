@@ -1,12 +1,12 @@
 {
   "schema": "lupema-daily-knowledge-v1",
-  "publishedOn": "2026-12-29",
-  "title": "Marcos do cronograma: pontos de referência para acompanhar as etapas",
-  "text": "Um marco representa um momento relevante do projeto, como o início ou a conclusão de uma etapa. No cronograma, ele tem duração zero: indica um acontecimento, enquanto as atividades representam o trabalho ao longo do tempo. A publicação Construção civil: planejamento e execução diferencia marcos de planejamento, cujas datas resultam da rede de atividades, de marcos contratuais, associados a datas impostas que precisam ser atendidas. Destacar esses pontos facilita visualizar quando cada etapa deve alcançar um resultado importante e verificar se a programação é compatível com os compromissos de prazo.",
+  "publishedOn": "2026-12-30",
+  "title": "Especificação de materiais: clareza para comparar cotações",
+  "text": "Uma boa especificação identifica o material pelas características necessárias, como matéria-prima, dimensões, acabamento e embalagem. A unidade de medida complementa a descrição, enquanto a forma de fornecimento indica como o produto é comercializado e influencia a cotação. Segundo a Rede Logística do Governo do Rio de Janeiro, descrições precisas ajudam a evitar propostas de produtos com características diferentes. A padronização do catálogo também facilita localizar itens e reduz a criação de cadastros repetidos. Para comparar preços com coerência, é essencial compreender exatamente qual material e qual apresentação estão sendo ofertados.",
   "sources": [
     {
-      "label": "Nahime e colaboradores — Construção civil: planejamento e execução (Atena, 2024), seção 20.4, disponível no eduCAPES",
-      "url": "https://educapes.capes.gov.br/bitstream/capes/741524/1/construcao-civil-planejamento-e-execucao.pdf"
+      "label": "Governo do Rio de Janeiro — Rede Logística: Catálogo de Materiais e Serviços (2021)",
+      "url": "https://redelog.rj.gov.br/redelog/catalogo-de-materiais-e-servicos/"
     }
   ]
 }
