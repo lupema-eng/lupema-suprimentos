@@ -1,12 +1,12 @@
 {
   "schema": "lupema-daily-knowledge-v1",
-  "publishedOn": "2027-01-01",
-  "title": "Alvenaria estrutural: integração dos projetos desde a concepção",
-  "text": "Na alvenaria estrutural, o desenvolvimento dos projetos precisa considerar o sistema construtivo desde a concepção da edificação. Em entrevista técnica da ABCP, a compatibilização entre arquitetura, estrutura, instalações elétricas, hidrossanitárias e prevenção de incêndio é apontada como uma premissa para definir os projetos executivos. A interação entre os profissionais permite tratar essas disciplinas de forma conjunta. A publicação também destaca a importância da especificação dos materiais e da qualidade da execução. Compreender essas interfaces ajuda a planejar o trabalho como um sistema integrado, em vez de analisar cada projeto isoladamente.",
+  "publishedOn": "2027-01-02",
+  "title": "5W2H: transforme uma intenção em um plano de ação",
+  "text": "O 5W2H ajuda a organizar uma ação respondendo a sete perguntas: o que será feito, por que é necessário, quem participa e responde pela execução, quando ocorrerá, onde, como será realizado e quais custos ou recursos serão necessários. O Portal de Ouvidorias do Governo Federal apresenta a ferramenta como apoio para compreender e planejar situações e projetos. As respostas permitem reunir, no mesmo plano, a finalidade da ação e as condições para realizá-la. Além da data de início, considerar momentos de revisão ajuda a manter o planejamento acompanhado ao longo da execução.",
   "sources": [
     {
-      "label": "ABCP — Alvenaria estrutural em pauta, entrevista técnica com Michelli Silvestre (14/10/2013)",
-      "url": "https://abcp.org.br/alvenaria-estrutural-em-pauta/"
+      "label": "Portal de Ouvidorias do Governo Federal — Governança de serviços: 5W2H",
+      "url": "https://www.gov.br/ouvidorias/pt-br/ouvidorias/renouv/gts-e-cts/produtos/governanca-de-servicos/quero-implementar/5w2h"
     }
   ]
 }
